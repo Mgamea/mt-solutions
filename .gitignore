@@ -1,0 +1,5 @@
+# Jamais dans ce dépôt public : la partie privée et ses données
+mougatech/api.php
+mougatech/config.php
+mougatech/gestion/
+*.sqlite*
